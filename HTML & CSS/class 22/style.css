@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo img {
+    width: 80px;
+    height: 40px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+}
+
+.navbar li {
+    font-size: 16px;
+    color: #364153;
+}
+
+.navbar button {
+    width: 140px;
+    height: 36px;
+    border-radius: 24px;
+    border: none;
+    background-color: #0B73B7;
+    color: white;
+    cursor: pointer;
+}
+
+.header {
+    padding: 16px 0;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.container {
+    /* border: 1px solid red; */
+    background-color: #f7f8fc;
+}
+
+.heroSection {
+    height: 233px;
+    background: linear-gradient(to right, #0069D0, rgba(109, 168, 0, 0.71));
+    display: flex;
+    align-items: center;
+}
+
+.centerContainer {
+    width: 50%;
+    margin: 0 auto;
+
+}
+
+.enrollPara {
+    color: white;
+    margin-bottom: 16px;
+}
+
+.regHeading {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 12px;
+
+}
+
+.para1 {
+    color: white;
+    font-size: 18px;
+}
+
+.form {
+    background-color: #f7f8fc;
+    padding: 50px 0;
+}
+
+
+/* tabContainer */
+
+.tabContainer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 16px;
+    background-color: white;
+    /* margin-top: 20px; */
+    border-radius: 8px;
+}
+
+.tabContainer div {
+    background-color: #0069D0;
+    flex: 1;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 18px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+}
+
+
+.locationContainer {
+    margin-top: 50px;
+}
+
+.locationContainer h1 {
+    color: #2d2d2d;
+    font-size: 20px;
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 16px 0;
+    width: 50%;
+}
+
+.inputContainer label {
+    color: #374151;
+}
+
+.inputContainer input {
+    padding: 16px;
+    border: none;
+    border: 1px solid #d1d5db;
+    background-color: transparent;
+    border-radius: 16px;
+    outline: none;
+}
+
+.inputParent{
+    display: flex;
+    gap: 50px;
+}

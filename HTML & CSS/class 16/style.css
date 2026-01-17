@@ -1,0 +1,85 @@
+.listing {
+    list-style-type: decimal;
+    /* border: 1px solid red; */
+}
+
+
+.listing li {
+    border: 1px solid black;
+    /* list-style-position: inside; */
+    list-style: none;
+    margin: 10px 0;
+}
+
+
+.myTable {
+    border: 1px solid black;
+    width: 100%;
+
+    /* border-spacing: 20px; */
+    border-collapse: collapse;
+    empty-cells: hide;
+    background-color: red;
+}
+
+.myTable tr {
+    border: 1px solid red;
+    /* margin: 50px;
+    padding: 50px; */
+    background-color: green;
+}
+
+.myTable td {
+    border: 1px solid purple;
+    /* margin: 50px; */
+    padding: 40px;
+    background-color: orange;
+}
+
+.btn {
+    background-color: blue;
+}
+
+.btn:hover {
+    background-color: red;
+}
+
+
+
+/* table styling */
+.myTable2 {
+    border: 1px solid black;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.myTable2 thead th{
+    border: 1px solid black;
+    padding: 16px;
+    background-color: grey;
+
+}
+
+.myTable2 tbody td {
+    border: 1px solid black;
+    padding: 16px;
+    text-align: center;
+    /* background-color: lightskyblue; */
+
+}
+
+
+.myTable2 tbody tr{
+    background-color: lightskyblue;
+
+}
+
+.myTable2 tbody tr:hover{
+    background-color: blue;
+}
+
+
+.myTable2 tbody td:hover{
+    background-color: grey;
+
+}

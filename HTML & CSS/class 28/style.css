@@ -1,0 +1,22 @@
+.myNavbar {
+    background-color: #41E2BA !important;
+}
+
+
+
+.coursesDropdown a:hover {
+    background-color: #41E2BA !important;
+}
+
+
+.mycarousel img {
+    height: 500px;
+}
+
+.courseModal  .modal-dialog{
+    min-width: 70%;
+}
+
+.modalSlider img {
+    height: 300px;
+}

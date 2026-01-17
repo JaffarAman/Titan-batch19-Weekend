@@ -1,0 +1,41 @@
+/* h1{
+    color: orange;
+}
+
+p{
+    color :purple;
+    background-color: black ;
+} */
+
+/* p{
+    color: red;   
+}
+
+h1{
+    background-color: lightblue;
+} */
+
+/* type selector */
+/* h1{
+
+} */
+
+
+#p1 {
+    color: red;
+    font-size: 30px;
+}
+
+
+.para{
+    color: purple;
+}
+
+
+.paraSpan{
+    color: red;
+}
+
+.paraIn{
+    color: purple;
+}

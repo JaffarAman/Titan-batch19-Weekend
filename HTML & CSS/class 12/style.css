@@ -1,0 +1,55 @@
+/* tag selector */
+/* h1{
+    color: red;
+} */
+
+
+/* id selector */
+/* #Id-Value */
+#heading2 {
+    color: orange;
+    background-color: black;
+}
+
+
+.heading1 {
+    color: red;
+}
+
+
+
+
+.colorElement {
+    /* color: red; */
+    /* color: rgb(4, 87, 19); */
+    /* color: #9AE630; */
+    /* color: rgb(163, 60, 47); */
+
+    /* color: #A33C2F; */
+    color: #0866FF;
+    background-color: #36A420;
+}
+
+
+
+.para {
+    color: #2D9966;
+
+    font-size: 50px;
+    font-weight: bold;
+    font-style: italic;
+
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+    text-transform: capitalize;
+    /* text-decoration: underline; */
+    /* text-decoration: line-through; */
+    /* text-decoration: overline; */
+    /* word-spacing: 50px;
+    letter-spacing: 30px; */
+    /* line-height: 100px; */
+
+    /* text-align: center  ; */
+    text-align: justify;
+
+}

@@ -1,0 +1,136 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.box1 {
+    border: 1px solid black;
+    width: 300px;
+    padding: 50px;
+
+} */
+
+
+/* * {
+    color: purple;
+    font-family: monospace;
+    font-size: 32px;
+} */
+
+
+
+/* .heading1 {
+    color: red;
+} */
+
+
+
+/* .heading1,
+.para1,
+div {
+    color: red;
+    font-size: 40px;
+    font-family: monospace;
+    text-transform: uppercase;
+} */
+
+
+/* .parent>p {
+    color: black;
+} */
+
+/* .parent p{
+    color: orange;
+} */
+
+/* 
+.parent > p{
+        color: blue;
+} */
+
+/* .parent p{
+    color: aqua;
+} */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+body {
+    background: #654ea3;
+    /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #eaafc8, #654ea3);
+    /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #eaafc8, #654ea3);
+    /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+
+}
+
+.formContainer {
+    width: 40%;
+    /* border: 1px solid black; */
+    margin: 50px auto;
+    padding: 50px;
+    border-radius: 16px;
+    background-color: white;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.formContainer h1 {
+    text-align: center;
+    font-size: 42px;
+}
+
+.actionBtn {
+    /* border: 1px solid black; */
+    text-align: center;
+    margin-top: 30px;
+}
+
+.actionBtn button {
+    padding: 16px;
+    width: 140px;
+    border: none;
+    border-radius: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(59, 59, 241);
+    color: white;
+}
+
+.form {
+    margin-top: 30px;
+}
+
+.form input {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin: 10px 0;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid black;
+    font-size: 24px;
+}
+
+.form button {
+    margin-top: 20px;
+    padding: 16px;
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: rgb(59, 59, 241);
+    color: white;
+    cursor: pointer;
+}

@@ -1,0 +1,88 @@
+h1 {
+    color: red;
+}
+
+.para {
+    color: red;
+}
+
+.paraSpan {
+    color: blue;
+}
+
+.paraSpan2 {
+    color: orange;
+}
+
+
+.firstLetter {
+    color: purple;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+
+.para2 {
+    color: purple;
+    text-transform: lowercase;
+}
+
+
+.para2 span {
+    color: red;
+}
+
+.unOrderList li {
+    color: orange;
+    font-style: italic;
+    font-weight: bold;
+}
+
+
+.box1 {
+    /* border: 1px solid red; */
+
+    /* border-width: 10px;
+    border-style: dashed;
+    border-color: red; */
+
+    border: 1px solid black;
+    width: 50%;
+
+    /* margin-left: auto;
+    margin-right: auto; */
+
+
+    margin: 10px auto;
+
+
+}
+
+.box2 {
+    background-color: red;
+    display: inline-block;
+    /* display: none; */
+    visibility: visible;
+}
+
+.box3 {
+    background-color: blue;
+    display: inline-block;
+
+}
+
+a {
+    display: block;
+}
+
+.box100 {
+    /* border: 1px solid red; */
+    width: 300px;
+    height: 300px;
+    padding: 100px;
+    /* border-radius: 32px; */
+    border-radius: 50%;
+    /* box-shadow: 10px 10px 10px black; */
+    /* box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; */
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
