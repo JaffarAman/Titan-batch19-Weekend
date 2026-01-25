@@ -63,6 +63,19 @@
 // var percentage = (obtMarks / totalMarks) * 100
 
 
+// Splice
+// slice
+
+// for loop
+
+if(opt === "+"){
+    console.log(num1 + num2);
+    
+}else if(opt == "-"){
+    console.log(num1 - num2);
+
+}
+
 // if (percentage >= 80 && percentage <= 100) {
 //     console.log("A++" , percentage)
 // } else if (percentage >= 70 && percentage <= 80) {
